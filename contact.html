@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>상담하기 | 치킨 프랜차이즈 가맹점 세무기장 | 이지스세무회계컨설팅</title>
+<meta name="description" content="BBQ·bhc 등 치킨 프랜차이즈 가맹점 세무기장과 부가가치세·종합소득세 경정청구 검토. 대표세무사 남궁찬호가 직접 진행합니다.">
+<meta property="og:title" content="치킨 프랜차이즈 가맹점 세무기장 · 경정청구 | 이지스세무회계컨설팅">
+<meta property="og:description" content="정산 구조를 아는 세무사가 직접 기장하고, 지난 신고분도 다시 점검합니다.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="index.html" class="brand" aria-label="이지스세무회계컨설팅 홈으로">
+      <img src="img/logo-black.png" alt="이지스세무회계컨설팅" width="202" height="30">
+    </a>
+    <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav aria-label="주 메뉴">
+      <a href="index.html">서비스</a>
+      <a href="price.html">이용요금</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="contact.html" class="btn btn-navy btn-sm on" aria-current="page">상담 신청</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="pr contact-pr">
+  <div class="pr-wrap">
+    <p class="pr-kicker">상담 신청</p>
+    <h1 class="pr-title">편하신 방법으로<br><span>상담을 신청</span>하세요.</h1>
+    <p class="ct-sub">접수 순서대로 1영업일 이내, 평일 10시~18시에 연락드립니다.</p>
+
+    <div class="pcard-wrap ct-form">
+      <div class="pc-head"><div><h2>상담 신청서</h2></div></div>
+      <form id="consultForm" novalidate>
+        <div class="row">
+          <div class="field"><label for="name">성함<i>*</i></label><input type="text" id="name" name="성함" required autocomplete="name"></div>
+          <div class="field"><label for="phone">연락처<i>*</i></label><input type="tel" id="phone" name="연락처" required placeholder="010-0000-0000" autocomplete="tel"></div>
+        </div>
+        <div class="field"><label>브랜드<i>*</i></label>
+          <div class="chips">
+            <label><input type="radio" name="브랜드" value="BBQ" required><span>BBQ</span></label>
+            <label><input type="radio" name="브랜드" value="bhc"><span>bhc</span></label>
+            <label><input type="radio" name="브랜드" value="기타"><span>기타</span></label>
+          </div>
+        </div>
+        <div class="field"><label>점포 수<i>*</i></label>
+          <div class="chips">
+            <label><input type="radio" name="점포수" value="1개" required><span>1개</span></label>
+            <label><input type="radio" name="점포수" value="2개"><span>2개</span></label>
+            <label><input type="radio" name="점포수" value="3개 이상"><span>3개 이상</span></label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="region">점포 지역</label><input type="text" id="region" name="점포지역" placeholder="예: 서울 강동구"></div>
+          <div class="field"><label for="since">영업 시작 연도</label>
+            <select id="since" name="영업시작연도">
+              <option value="">선택</option>
+              <option>창업 준비 중</option><option>2026년</option><option>2025년</option><option>2024년</option><option>2023년</option><option>2022년</option><option>2021년 이전</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label>현재 기장 상황<i>*</i></label>
+          <div class="chips">
+            <label><input type="radio" name="기장상황" value="다른 세무사" required><span>다른 세무사</span></label>
+            <label><input type="radio" name="기장상황" value="외식업협회"><span>외식업협회</span></label>
+            <label><input type="radio" name="기장상황" value="담당세무사 없음"><span>담당세무사 없음</span></label>
+            <label><input type="radio" name="기장상황" value="직접 신고"><span>직접 신고</span></label>
+            <label><input type="radio" name="기장상황" value="신규 개업 예정"><span>신규 개업 예정</span></label>
+          </div>
+        </div>
+        <div class="field"><label>관심 서비스<i>*</i></label>
+          <div class="chips">
+            <label><input type="radio" name="관심서비스" value="세무기장" required><span>세무기장</span></label>
+            <label><input type="radio" name="관심서비스" value="경정청구"><span>경정청구</span></label>
+            <label><input type="radio" name="관심서비스" value="둘 다"><span>둘 다</span></label>
+          </div>
+        </div>
+        <div class="field"><label>상담 방식<i>*</i></label>
+          <div class="chips">
+            <label><input type="radio" name="상담방식" value="전화" required><span>전화</span></label>
+            <label><input type="radio" name="상담방식" value="카카오톡"><span>카카오톡</span></label>
+            <label><input type="radio" name="상담방식" value="방문"><span>방문</span></label>
+          </div>
+        </div>
+        <div class="field"><label for="msg">문의 내용</label><textarea id="msg" name="문의내용" placeholder="궁금하신 내용을 자유롭게 적어주세요."></textarea></div>
+
+        <label class="agree"><input type="checkbox" id="agree" required> <span>개인정보 수집·이용에 동의합니다. (필수)</span></label>
+        <div class="privacy">
+          수집 항목: 성함, 연락처, 점포 정보, 문의 내용 · 이용 목적: 상담 회신 및 안내 · 보유 기간: 상담 신청일로부터 2년 (파기 요청 시 즉시 파기) · 동의를 거부할 수 있으며, 거부 시 상담 신청이 제한됩니다. 신청 내용은 Google LLC(미국 등)의 Apps Script·Gmail을 통해 전달·보관됩니다. <a href="privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기</a>
+        </div>
+        <input type="hidden" name="유입" value="franchise.aegistax.kr">
+        <button type="submit" class="btn btn-gold" id="submitBtn">상담 신청하기</button>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-meta">
+      <span class="f-copy">&copy; 이지스세무회계컨설팅</span>
+      <button type="button" class="biz-toggle" aria-expanded="false" aria-controls="bizDetail">사업자정보 확인<svg viewBox="0 0 16 16" class="chev" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></button>
+      <a class="f-privacy" href="privacy.html">개인정보처리방침</a>
+    </div>
+    <div class="biz-panel" id="bizDetail" hidden>
+      <div class="biz-grid">
+        <div><span class="k">상호</span>이지스세무회계컨설팅</div>
+        <div><span class="k">대표자</span>남궁찬호</div>
+        <div><span class="k">사업자등록번호</span>881-01-03612</div>
+        <div><span class="k">주소</span>서울특별시 강동구 고덕비즈밸리로 26, B동 226호 (강동U1센터)</div>
+        <div><span class="k">전화</span>02-6072-0526</div>
+        <div><span class="k">이메일</span>mail@aegistax.kr</div>
+      </div>
+    </div>
+    <div class="notice">
+      이지스세무회계컨설팅은 BBQ·bhc 가맹본부와 제휴 관계가 없는 독립된 세무대리인입니다. 본 웹페이지에 쓰인 브랜드명은 상담 대상 업종을 안내하기 위한 표기입니다.
+    </div>
+  </div>
+</footer>
+<script>
+{
+  const b=document.querySelector('.biz-toggle'),d=document.getElementById('bizDetail');
+  if(b&&d)b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',o);d.hidden=!o;});
+}
+</script>
+
+<div class="mcta">
+  <a href="tel:01031519206" class="btn btn-navy">전화 상담</a>
+  <a href="contact.html" class="btn btn-gold">상담 신청</a>
+</div>
+<script>
+/* 상담 폼 전송 주소: 구글 Apps Script 웹앱 배포 URL을 넣으세요. 비어 있으면 전화·카카오톡 안내만 표시됩니다. */
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyULnzoCTjxKsKg_pZgFWO-Qk07-QIJNEcu2oB2ND4hxktyJsRA5envPsn1I_pniwC5/exec";
+
+const form = document.getElementById('consultForm');
+const msg = document.getElementById('formMsg');
+const btn = document.getElementById('submitBtn');
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  msg.className = 'form-msg';
+  const missing = [];
+  if (!form.성함.value.trim()) missing.push('성함');
+  if (!/^0\d{1,2}-?\d{3,4}-?\d{4}$/.test(form.연락처.value.trim())) missing.push('연락처');
+  ['브랜드','점포수','기장상황','관심서비스','상담방식'].forEach(n => {
+    if (!form.querySelector(`input[name="${n}"]:checked`)) missing.push(n.replace('점포수','점포 수').replace('기장상황','기장 상황').replace('관심서비스','관심 서비스').replace('상담방식','상담 방식'));
+  });
+  if (!document.getElementById('agree').checked) missing.push('개인정보 동의');
+  if (missing.length) {
+    msg.textContent = '다음 항목을 확인해 주세요: ' + missing.join(', ');
+    msg.classList.add('err');
+    return;
+  }
+  if (!SCRIPT_URL) {
+    msg.textContent = '온라인 접수 준비 중입니다. 세무사 직통(010-3151-9206) 또는 카카오톡 채널로 문의해 주세요.';
+    msg.classList.add('err');
+    return;
+  }
+  btn.disabled = true; btn.textContent = '접수 중…';
+  try {
+    const data = new FormData(form);
+    data.append('접수일시', new Date().toLocaleString('ko-KR', {timeZone:'Asia/Seoul'}));
+    await fetch(SCRIPT_URL, { method:'POST', body:new URLSearchParams(data), mode:'no-cors' });
+    form.reset();
+    msg.textContent = '접수되었습니다. 접수 순서대로 1영업일 이내, 평일 10시~18시에 연락드리겠습니다.';
+    msg.classList.add('ok');
+  } catch (err) {
+    msg.textContent = '전송에 실패했습니다. 세무사 직통(010-3151-9206) 또는 카카오톡 채널로 문의해 주세요.';
+    msg.classList.add('err');
+  } finally {
+    btn.disabled = false; btn.textContent = '상담 신청하기';
+  }
+});
+</script>
+<script>
+(function(){var b=document.querySelector('.menu-btn'),n=document.querySelector('header nav');if(!b||!n)return;
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.classList.toggle('open',o);b.setAttribute('aria-expanded',o);});
+n.addEventListener('click',function(e){if(e.target.closest('a')){n.classList.remove('open');b.classList.remove('open');b.setAttribute('aria-expanded',false);}});})();
+</script>
+</body>
+</html>
