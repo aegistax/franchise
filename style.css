@@ -922,3 +922,12 @@ footer a.f-privacy{color:#6b7385;text-decoration:none;cursor:pointer;font-weight
 footer a.f-privacy:hover{color:var(--ink);text-decoration:underline}
 .privacy a{color:var(--gold)}
 footer a.f-privacy{font-weight:400}
+/* about (mobile): career list full width under photo+name so each item stays on one line */
+@media (max-width:900px){
+  .ab-grid{grid-template-rows:auto auto}
+  .ab-photo{grid-row:1}
+  .ab-name{grid-row:1;align-self:center;margin-top:0}
+  .ab-cols>div:first-child,.ab-cols>div:last-child{grid-column:1 / -1;grid-row:2;margin-top:22px}
+  .ab-cols>div:first-child li{font-size:15px;white-space:nowrap;letter-spacing:-.01em}
+}
+@media (max-width:359px){.ab-cols>div:first-child li{font-size:13.5px}}
